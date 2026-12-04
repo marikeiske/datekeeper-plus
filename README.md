@@ -1,3 +1,21 @@
+# Datekeeper Plus
+
+React calendar application prototype with Supabase-backed authentication and event queries.
+
+## Implementation
+
+The main calendar page supports month/week views, event retrieval, recurring-event queries, Brazilian holidays, search and filters, and reminder state. It redirects unauthenticated users to the authentication route. Calendar components live under `src/components/Calendar/`.
+
+## Local development
+
+Install dependencies with `npm install` and run `npm run dev`. Configure an authorized development Supabase project with the expected tables and recurring-event function before testing. Do not use production credentials or personal calendar data.
+
+## Security and status
+
+A committed environment file is present; review its contents locally for sensitive values and rotate any exposed secrets. Client-side user filters do not replace database row-level security. Verify policies, recurrence, time zones and reminder delivery before production use. Originally scaffolded with Lovable.
+
+## Previous project documentation
+
 # Welcome to your Calender project
 
 ## Project info
